@@ -1,0 +1,5 @@
+# Keep pushed GitHub Pages repo clean (all CSS & JS are inlined inside index.html)
+styles.css
+script.js
+.DS_Store
+Thumbs.db
