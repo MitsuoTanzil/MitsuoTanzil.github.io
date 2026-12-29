@@ -2647,13 +2647,13 @@ html[lang='ja'] .section-title {
                 <path d="M4 10h12M11 5l5 5-5 5"></path>
               </svg>
             </a>
-            <a href="#contact" class="btn btn-secondary" data-i18n="ctaContact">Book / Email Me</a>
-            <button type="button" class="btn btn-ghost" id="hero-print-btn">
-              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 7V3h10v4M5 14H3.5A1.5 1.5 0 0 1 2 12.5v-4A1.5 1.5 0 0 1 3.5 7h13A1.5 1.5 0 0 1 18 8.5v4a1.5 1.5 0 0 1-1.5 1.5H15M5 12h10v5H5v-5z"></path>
+            <a href="resume.pdf" download="Sheik_Abdullah_MD_Tanzil_Resume.pdf" class="btn btn-secondary">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 3v9.5M6.5 9l3.5 3.5L13.5 9M4 15.5h12"></path>
               </svg>
-              <span data-i18n="ctaPrint">Print CV</span>
-            </button>
+              <span data-i18n="downloadResume">Download Resume (PDF)</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="ctaContact">Book / Email Me</a>
           </div>
 
           <div class="quick-links" aria-label="Direct contact links">
@@ -3388,6 +3388,16 @@ html[lang='ja'] .section-title {
                 <span data-i18n="visitBtn">Visit</span>
               </a>
             </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="mono-label" data-i18n="ctResumeLabel">RESUME (PDF)</span>
+                <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-value">Sheik_Abdullah_MD_Tanzil_Resume.pdf</a>
+              </div>
+              <a href="resume.pdf" download="Sheik_Abdullah_MD_Tanzil_Resume.pdf" class="copy-btn copy-btn-link">
+                <span data-i18n="downloadBtn">Download</span>
+              </a>
+            </div>
           </div>
 
           <p class="contact-note">
@@ -3439,6 +3449,7 @@ html[lang='ja'] .section-title {
       <p>© <span id="year">2026</span> Sheik Abdullah MD Tanzil · Press <kbd class="inline-kbd">⌘K</kbd> / <kbd class="inline-kbd">Ctrl+K</kbd> anytime to navigate.</p>
       <div class="footer-links">
         <a href="#top" data-i18n="backToTop">Back to top</a>
+        <a href="resume.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footerResume">Resume PDF</a>
         <a href="https://www.linkedin.com/in/sheik-abdullah-md-tanzil" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="mailto:mitsuotanzil@gmail.com">Email</a>
       </div>
@@ -4143,6 +4154,7 @@ html[lang='ja'] .section-title {
     { label: 'Copy Email (mitsuotanzil@gmail.com)', cat: 'Action', action: function () { copyText('mitsuotanzil@gmail.com').then(function () { showToast('Email copied'); }); } },
     { label: 'Copy Phone (+8801747787209)', cat: 'Action', action: function () { copyText('+8801747787209').then(function () { showToast('Phone copied'); }); } },
     { label: 'Toggle Light / Dark Theme', cat: 'Action', action: toggleTheme },
+    { label: 'Download Resume (PDF)', cat: 'Action', action: function () { window.open('resume.pdf', '_blank', 'noopener'); } },
     { label: 'Print Clean CV View', cat: 'Action', action: function () { window.print(); } },
     { label: 'Open LinkedIn Profile', cat: 'External', action: function () { window.open('https://www.linkedin.com/in/sheik-abdullah-md-tanzil', '_blank', 'noopener'); } }
   ];
@@ -4330,6 +4342,10 @@ html[lang='ja'] .section-title {
       ctaExperience: 'View Experience',
       ctaContact: 'Book / Email Me',
       ctaPrint: 'Print CV',
+      downloadResume: 'Download Resume (PDF)',
+      ctResumeLabel: 'RESUME (PDF)',
+      downloadBtn: 'Download',
+      footerResume: 'Resume PDF',
       heroLocation: 'Dhaka, BD (UTC+6)',
       cardLabel: 'OPERATIONS CONTROL CARD',
       metricExp: 'Remote US/CA experience',
@@ -4457,6 +4473,10 @@ html[lang='ja'] .section-title {
       ctaExperience: 'অভিজ্ঞতা দেখুন',
       ctaContact: 'ইমেইল / যোগাযোগ করুন',
       ctaPrint: 'সিভি প্রিন্ট',
+      downloadResume: 'রিজিউমে ডাউনলোড (PDF)',
+      ctResumeLabel: 'রিজিউমে (PDF)',
+      downloadBtn: 'ডাউনলোড',
+      footerResume: 'রিজিউমে PDF',
       heroLocation: 'ঢাকা, বাংলাদেশ (UTC+6)',
       cardLabel: 'অপারেশনস কন্ট্রোল কার্ড',
       metricExp: 'US/CA রিমোট অভিজ্ঞতা',
@@ -4584,6 +4604,10 @@ html[lang='ja'] .section-title {
       ctaExperience: '職務経歴を見る',
       ctaContact: 'メール・相談',
       ctaPrint: '履歴書を印刷',
+      downloadResume: '履歴書をダウンロード (PDF)',
+      ctResumeLabel: '履歴書 (PDF)',
+      downloadBtn: '保存',
+      footerResume: '履歴書 PDF',
       heroLocation: 'ダッカ・バングラデシュ (UTC+6)',
       cardLabel: 'オペレーション・ダッシュボード',
       metricExp: '北米リモート実務経験',
